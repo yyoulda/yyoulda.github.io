@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="youlda's homepage — Security Researcher / Cryptography / CTF & Offensive Security">
+<meta name="author" content="youlda">
+<title>youlda · Personal Homepage</title>
+<style>
+  :root{
+    --bg:#0b0d12;
+    --card:#12161f;
+    --card2:#0f131b;
+    --border:#1f2633;
+    --text:#e6e9ef;
+    --muted:#9aa4b2;
+    --accent:#4f8cff;
+    --accent2:#22d3a6;
+    --code:#c7ff6b;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:radial-gradient(1200px 600px at 80% -10%, rgba(79,140,255,.12), transparent),
+               radial-gradient(1000px 500px at 0% 20%, rgba(34,211,166,.08), transparent),
+               var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.7;
+    min-height:100vh;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:48px 24px 80px;}
+
+  .hero{
+    display:flex;align-items:center;gap:28px;flex-wrap:wrap;
+    padding:36px 0 28px;
+    border-bottom:1px solid var(--border);
+  }
+  .avatar{
+    width:110px;height:110px;border-radius:50%;flex:0 0 auto;
+    display:flex;align-items:center;justify-content:center;
+    font-size:40px;font-weight:800;letter-spacing:1px;
+    color:#0b0d12;
+    background:linear-gradient(135deg,var(--accent),var(--accent2));
+    box-shadow:0 8px 30px rgba(79,140,255,.25);
+    user-select:none;
+  }
+  .hero-meta h1{font-size:30px;font-weight:800;letter-spacing:1px;}
+  .hero-meta .role{color:var(--muted);margin-top:4px;font-size:15px;}
+  .tagline{margin-top:8px;color:var(--text);font-size:15px;}
+  .tagline span{color:var(--accent);}
+  .badges{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;}
+  .badge{
+    font-size:12px;color:var(--accent);background:rgba(79,140,255,.1);
+    border:1px solid rgba(79,140,255,.28);border-radius:999px;padding:4px 12px;
+  }
+
+  section{margin-top:44px;}
+  h2{
+    font-size:19px;font-weight:700;margin-bottom:18px;display:flex;align-items:center;gap:10px;
+  }
+  h2::before{content:"";width:4px;height:18px;background:linear-gradient(var(--accent),var(--accent2));border-radius:2px;}
+
+  .card{
+    background:var(--card);border:1px solid var(--border);border-radius:14px;
+    padding:20px 22px;margin-bottom:16px;
+  }
+  p{color:var(--text);font-size:15px;}
+  .muted{color:var(--muted);}
+
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:640px){.grid2{grid-template-columns:1fr;}}
+
+  .interest-item{display:flex;gap:12px;align-items:flex-start;}
+  .interest-item .ico{font-size:20px;line-height:1.4;}
+  .interest-item .t{font-weight:600;font-size:15px;}
+  .interest-item .d{color:var(--muted);font-size:13.5px;}
+
+  .award{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:center;}
+  .award .a-t{font-size:15px;font-weight:600;}
+  .award .a-meta{color:var(--muted);font-size:13px;text-align:right;}
+  .award .tag{
+    display:inline-block;font-size:11px;color:var(--code);
+    background:rgba(199,255,107,.1);border:1px solid rgba(199,255,107,.3);
+    padding:2px 9px;border-radius:6px;margin-left:8px;vertical-align:middle;
+  }
+
+  .tags{display:flex;flex-wrap:wrap;gap:9px;}
+  .tag-s{
+    font-size:13px;color:var(--text);background:var(--card2);
+    border:1px solid var(--border);border-radius:8px;padding:5px 12px;
+  }
+  .tag-s b{color:var(--accent2);font-weight:600;}
+
+  pre{
+    background:#0a0d13;border:1px solid var(--border);border-radius:10px;
+    padding:14px 16px;font-family:"SF Mono",Consolas,Menlo,monospace;font-size:13px;
+    color:var(--text);overflow:auto;margin-top:8px;
+  }
+  pre .c{color:#5b6a7a;}
+  pre .k{color:var(--accent);}
+  pre .v{color:var(--code);}
+
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .links{display:flex;gap:18px;flex-wrap:wrap;}
+  .links a{font-size:15px;}
+
+  footer{
+    margin-top:64px;padding-top:22px;border-top:1px solid var(--border);
+    color:var(--muted);font-size:13px;text-align:center;
+  }
+  footer .hl{color:var(--accent2);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="avatar">y</div>
+    <div class="hero-meta">
+      <h1>youlda</h1>
+      <div class="role">Security Researcher · Cryptography · CTF / Offensive Security</div>
+      <div class="tagline">Started with <span>cryptography</span>, now active across CTF and the offensive-security frontline.</div>
+      <div class="badges">
+        <span class="badge">Modern Cryptography</span>
+        <span class="badge">CTF / Network Security</span>
+        <span class="badge">Reverse Engineering &amp; Attack-Defense</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- About -->
+  <section>
+    <h2>About Me</h2>
+    <div class="card">
+      <p>Hi, I&rsquo;m <b>youlda</b> — a security researcher and engineer. I started from <b>cryptography</b>
+      and now work across <b>CTF and offensive/defensive security</b>: from classical ciphers, modern
+      block/stream ciphers and RSA-family algorithms, to penetration testing, injection and
+      authentication-bypass techniques, flawed cryptographic business logic, and protocol security
+      &amp; key management in real-world scenarios.</p>
+      <p style="margin-top:10px;color:var(--muted)">I use cryptography as the backbone that ties offensive-security knowledge together, and
+      I verify my understanding of security principles with code and CTF challenges.</p>
+    </div>
+  </section>
+
+  <!-- Research Interests -->
+  <section>
+    <h2>Research Interests</h2>
+    <div class="card">
+      <div class="grid2">
+        <div class="interest-item">
+          <div class="ico">🔐</div>
+          <div>
+            <div class="t">Applied Cryptography</div>
+            <div class="d">Classical ciphers, RSA, ECC, block/stream ciphers, and analysis and automated reproduction of attacks on encryption protocols.</div>
+          </div>
+        </div>
+        <div class="interest-item">
+          <div class="ico">🛡️</div>
+          <div>
+            <div class="t">Offensive Security</div>
+            <div class="d">Injection, authentication bypass, flaw chains in crypto business logic — vulnerability discovery, exploitation, and defense.</div>
+          </div>
+        </div>
+        <div class="interest-item">
+          <div class="ico">⚙️</div>
+          <div>
+            <div class="t">Tools &amp; Engineering</div>
+            <div class="d">Building probing, decryption, and reverse-engineering helpers that turn attack ideas into reusable tooling.</div>
+          </div>
+        </div>
+        <div class="interest-item">
+          <div class="ico">🎯</div>
+          <div>
+            <div class="t">Competitive Attack-Defense</div>
+            <div class="d">Participating in CTF events, sharpening the ability to locate and break core vulnerabilities under time pressure.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Awards & Publications -->
+  <section>
+    <h2>Awards &amp; Publications</h2>
+    <div class="card">
+      <div class="award">
+        <div class="a-t">Cybersecurity Competitions <span class="tag">CTF · Cryptography</span></div>
+      </div>
+      <p class="muted" style="margin-top:8px;font-size:14px">
+        <b>Telecom Industry Competition</b> — First Prize. Focused mainly on 
+        <b>cryptography</b> challenges — recovering keys and restoring ciphertext within
+        deadlines, making key contributions to the team&rsquo;s ranking.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="award">
+        <div class="a-t">Cryptography Papers</div>
+      </div>
+      <p class="muted" style="margin-top:8px;font-size:14px">
+        Published cryptography research at <b>IEEE Transactions on Services Computing</b> (TSC, CCF-A)
+        and <b>Cryptographic Hardware and Embedded Systems</b> (CHES, CCF-B), covering several
+        frontier problems in modern cryptography and protocol security.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="interest-item">
+        <div class="ico">🧩</div>
+        <div>
+          <div class="t">Public Write-ups &amp; Open-source Analysis</div>
+          <div class="d">Continuously curating CTF crypto write-ups and automated attack scripts, published as a reproducible knowledge base (ongoing).</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact removed -->
+
+  <footer>
+    © 2026 <span class="hl">youlda</span> · Built with ❤ on GitHub Pages · No personal identity information on this page
+  </footer>
+
+</div>
+</body>
+</html>
